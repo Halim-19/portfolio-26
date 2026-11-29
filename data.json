@@ -68,6 +68,30 @@
       "url": ""
     },
     {
+      "id": 11,
+      "title": "Football AI Tracking & Analysis System",
+      "category": "AI Applications",
+      "type": "Computer Vision & Sports Analytics",
+      "year": 2026,
+      "file": "assets/football-ai.png",
+      "description": "A computer vision system for automated football match analysis. It uses a football-specific YOLO11 model to detect players and goalkeepers, classifies teams based on jersey colors using K-means clustering, and tracks players across video frames with ByteTrack. The system also integrates football pitch landmark detection, homography estimation, and an interactive visualization interface for reviewing detections, player trajectories, team assignments, and tracking data.",
+      "tags": [
+        "Python",
+        "Computer Vision",
+        "YOLO11",
+        "OpenCV",
+        "ByteTrack",
+        "Object Detection",
+        "Multi-Object Tracking",
+        "K-means Clustering",
+        "Pitch Landmark Detection",
+        "Homography",
+        "Sports Analytics",
+        "Data Visualization"
+      ],
+      "url": ""
+    },
+    {
       "id": 7,
       "title": "Diabetes Care Mobile App",
       "category": "Mobile Applications",
