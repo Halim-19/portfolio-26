@@ -188,6 +188,8 @@
     });
   }
 
+  document.getElementById("footYear").textContent = new Date().getFullYear();
+  
   /* ---------- Start ---------- */
   document.querySelector('.skip').addEventListener('click', function (e) {
     e.preventDefault(); // "#main" would otherwise be read by the hash router
@@ -206,3 +208,4 @@
       $('main').prepend(msg);
     });
 })();
+
